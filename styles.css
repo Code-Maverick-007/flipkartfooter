@@ -1,0 +1,170 @@
+/* Custom styles for Flipkart footer */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background-color: #f1f3f6;
+  color: #212121;
+  line-height: 1.5;
+}
+
+.main-content {
+  min-height: 60vh;
+  padding: 1.5rem;
+}
+
+/* Footer styles */
+footer {
+  background-color: #ffffff;
+  color: #212121;
+  font-size: 0.75rem;
+  border-top: 1px solid #e0e0e0;
+}
+
+.footer-top {
+  padding: 2.5rem 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1.875rem;
+}
+
+.footer-column h4 {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #878787;
+  margin-bottom: 1.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.footer-column a {
+  display: block;
+  color: #212121;
+  text-decoration: none;
+  margin-bottom: 0.75rem;
+  font-size: 0.75rem;
+  transition: color 0.2s ease;
+}
+
+.footer-column a:hover {
+  color: #2874f0;
+  text-decoration: none;
+}
+
+.footer-column.address p {
+  color: #212121;
+  font-size: 0.75rem;
+  line-height: 1.8;
+  margin-bottom: 0.75rem;
+}
+
+.footer-column.address a {
+  display: inline;
+  color: #2874f0;
+  margin: 0;
+  padding: 0;
+}
+
+/* Footer bottom styles */
+.footer-bottom {
+  padding: 1.25rem 0;
+  background-color: #ffffff;
+}
+
+.footer-bottom-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.footer-bottom-content > div {
+  display: flex;
+  align-items: center;
+  color: #2874f0;
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.footer-bottom-content > div:hover {
+  color: #1a5fb4;
+}
+
+.copyright {
+  color: #878787 !important;
+  margin-left: auto !important;
+  margin-right: 1.875rem !important;
+  cursor: default;
+}
+
+.payment-methods img {
+  height: 1.5rem;
+  margin-left: 1rem;
+  max-width: 100%;
+}
+
+/* Bootstrap overrides */
+.bi {
+  font-size: 1rem;
+  vertical-align: middle;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+  .footer-container {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .footer-bottom-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+  
+  .copyright {
+    margin: 0.5rem 0 !important;
+    order: 1;
+    width: 100%;
+    text-align: center;
+  }
+  
+  .payment-methods {
+    margin-top: 0.5rem;
+    width: 100%;
+  }
+  
+  .payment-methods img {
+    margin-left: 0;
+    margin-right: 0.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .footer-column {
+    margin-bottom: 1.25rem;
+  }
+  
+  .footer-column h4 {
+    margin-bottom: 1rem;
+  }
+}
+  
